@@ -51,3 +51,4 @@ form input[type=email]{width:100%;min-height:54px;border:1.5px solid var(--ink);
 form input:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 form .btn{border:0;font-family:inherit;cursor:pointer}
 footer a{display:inline-block;margin-top:10px;padding:6px 0}
+#done{background:#fff;border-radius:12px;padding:20px;outline:0;overflow-wrap:anywhere}#done h3{font-size:28px;margin-bottom:8px}#done p+p{margin-top:12px}[hidden]{display:none!important}
